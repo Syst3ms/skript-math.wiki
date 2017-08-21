@@ -24,7 +24,7 @@
 
 The evaluate expression respects operator priority, otherwise there would be no point in doing it. Speaking of operators, here are all default operators : `+`, `-`, `/`, `*`, `%` (modulus, aka remainder of division), `^` (exponentation).
 
-Skuared also provides bitwise operators of more complex operations. If you don't know what purpose these serve, you probably don't need them. Here they are : `<<` (left bit shift), `>>` (right bit shift), `>>>` (unsigned left bit shift). 
+Skuared also provides bitwise operators for more complex operations. If you don't know what purpose these serve, you probably don't need them. Here they are : `<<` (left bit shift), `>>` (right bit shift), `>>>` (unsigned right bit shift). 
 Skuared also provides default constant they you may encounter often. Here they are : `pi`, `e`, `NaN` (Not a Number) and `Infinity` (positive). **All constant names are case insensitive**. 
 
 If an operator has higher operator priority than another one, then it will be computed first. The higher the operator is in the list, the more it has priority. Here are operator priorities : 
@@ -43,7 +43,7 @@ NOTE : here, `number` includes all subtypes such as `int`, `long`, `float`, etc.
 
 Finally, implicit multiplication is supported. Meaning that `2(5 * pi)`, `(5 + 2)(pi / 180)` and `3pi` is perfectly valid code. 
 
-For now, Skuared prints an error in the console and return null if something has fucked up. In the future, the error will be stored in the `parse error` expression.
+For now, Skuared prints an error in the console and return null if something has fucked up. In the future, the error will be stored in a `skuared error` expression.
 
 
 
