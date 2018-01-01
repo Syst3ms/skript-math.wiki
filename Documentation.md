@@ -11,7 +11,7 @@
 register [new] constant [[with] symbol] %string% [(and|with)] value %number%
 ```
           
-Registers a constant (duh), which can be used in the evaluate expression (described in [Evaluating Expressions](https://github.com/Syst3ms/Skuared/wiki/Evaluating-expressions)). A constant name must consist of one letter optionally followed by one or more letters or digits. If that's any clearer to you, the regex Skuared uses is `[A-Za-z][A-Za-z\\d]*`.
+Registers a constant (duh), which can be used in the evaluate expression (described in [Evaluating Expressions](https://github.com/Syst3ms/Skuared/wiki/Evaluating-Expressions)). A constant name must consist of one letter optionally followed by one or more letters or digits. If that's any clearer to you, the regex Skuared uses is `[A-Za-z][A-Za-z\\d]*`.
 
 * **Expressions** : 
     * Levenshtein distance : `(levenshtein|string) distance between %string% and %string% [(ignor(e|ing) case)]`.
