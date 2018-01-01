@@ -4,7 +4,7 @@
     * Replacing a letter
     * Removing a letter
 
-### Syntaxes 👍 
+### Syntaxes : 
 * **Effects** : 
   * Register Constant : 
 ```autohotkey
