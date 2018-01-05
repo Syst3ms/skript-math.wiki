@@ -1,1 +1,1 @@
-Welcome to the Skuared wiki!
+Welcome to the skript-math wiki!
