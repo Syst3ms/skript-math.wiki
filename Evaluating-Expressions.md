@@ -5,6 +5,8 @@ This update will be so huge that :
  - *Skuared will be renamed to skript-math*
  - **Most importantly, the evaluation system will be radically different**
 
+(I really cba remaking this now)
+
 **Definition**:
  * Postfix : Also known as Postfix Notation or RPN (Reverse Polish Notation). The postfix notation is a mathematical notation where operators are placed *after* their operands. Regular mathematical notation is called infix notation (aka `5 + 2`). Infix `5 + 2` translates to `5 2 +` in postfix. Postfix is commonly used as an intermediate step to evaluating infix expressions. Postfix is MUCH easier to understand for algorithms because there is no such thing as operator precedence (PEMDAS) in it. That also means there are no brackets in postfix.
 **Note : a function such as `cos(10)` translates to `10 cos` in postfix**
