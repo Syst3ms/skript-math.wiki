@@ -1,4 +1,4 @@
-**IMPORTANT : You will need to setup a WOlframAlpha ID in order to use these effects to their fullest**
+**IMPORTANT : You will need to setup a WolframAlpha ID in order to use these effects to their fullest**
 
 ## What are computational effects ? 
 
@@ -19,7 +19,7 @@ set {_res} to 0
 loop (10 - 1 times): # seems redundant, but it's about how the effect works since you don't know the bounds.
     add (eval expr "x" with loop-number) to {_res}
 ```
-If the upper bound (the second number) is inferior or equal to 65535 (the maximum value of a short, if you want to know why), then Skuared will actually compute the summation itself, like shown above.
+If the upper bound (the second number) is inferior or equal to 65535 (the maximum value of a short, if you want to know why), then skript-math will actually compute the summation itself, like shown above.
 You can also sum an expression to infinity. Even though it sounds like this will always end up with infinity as a result, some famous constants can be calculated that way (most notably pi and e).
 If the upper bound is superior to 65535 or is infinity, then WolframAlpha will be used to compute the summation.
  * Products (Pi-notation): 
@@ -41,7 +41,7 @@ Always uses WolframAlpha.
 ((calculate|compute) derivative of|derivate) %string% [at %number%]
 d/dx\\(%string%\\) [where %number%]
 ```
-Calculates the derivative of an expression. If `at %number%` is omitted, then `last skuared result` will be set to a string representing the derivative of the expression. However, if it is put in, then `last skuared result` will be set to the result of the derivative of the expression at a certain point.
+Calculates the derivative of an expression. If `at %number%` is omitted, then `last skript-math result` will be set to a string representing the derivative of the expression. However, if it is put in, then `last skript-math result` will be set to the result of the derivative of the expression at a certain point.
 Always uses WolframAlpha.
  * Integrals :
 ```autohotkey
